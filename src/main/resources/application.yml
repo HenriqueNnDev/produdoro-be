@@ -1,0 +1,20 @@
+server:
+  port: 8082
+  servlet:
+    context-path: /produdoro/api
+
+spring:
+  application:
+    name: produdoro
+  mongodb:
+    uri: mongodb+srv://henrique:zRMFyKwuADc50dTh@wakanda.tvfjzdi.mongodb.net/produdoro?retryWrites=true&w=majority&appName=wakanda
+    auto-index-creation: true
+
+management:
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      exposure:
+        include: health, mappings
